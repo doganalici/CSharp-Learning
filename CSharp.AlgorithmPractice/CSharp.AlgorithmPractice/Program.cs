@@ -71,3 +71,94 @@ static int DizininEnBuyugunuBul(int[] dizi)
 
     return enBuyuk;
 }
+
+Console.WriteLine("*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/\n\n");
+
+static double OrtalamaBul(double x, double y, double z)
+{
+    double ortalama = (x + y + z) / 3;
+    return ortalama;
+}
+
+Console.WriteLine("Öğrenci Not Ortalama Sistemi");
+
+Console.Write("1. Sınav notunu giriniz: ");
+double not1 = Convert.ToDouble(Console.ReadLine());
+
+Console.Write("2. Sınav notunu giriniz: ");
+double not2 = Convert.ToDouble(Console.ReadLine());
+
+Console.Write("3. Sınav notunu giriniz: ");
+double not3 = Convert.ToDouble(Console.ReadLine());
+
+double sonuc2 = OrtalamaBul(not1, not2, not3);
+
+
+static void DurumYazdir(double ortalama)
+{
+    if (ortalama >= 60)
+    {
+        Console.WriteLine($"Tebrikler, geçtiniz. Ortalama: {ortalama}");
+    }
+    else
+    {
+        Console.WriteLine($"Maalesef, kaldınız. Ortalama: {ortalama}");
+    }
+}
+DurumYazdir(sonuc2);
+
+
+Console.WriteLine("*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/\n\n");
+
+
+Console.WriteLine("Öğrenci Not Ortalama Sistemi");
+Console.WriteLine("----------------------------");
+
+double note1 = NotAl(1);
+double note2 = NotAl(2);
+double note3 = NotAl(3);
+
+double ortalama = OrtalamaBul(note1, note2, note3);
+
+DurumYazdir(ortalama);
+
+
+static double NotAl(int sinavNo)
+{
+    while (true)
+    {
+        Console.Write($"{sinavNo}. sınav notunu giriniz: ");
+
+        string? giris = Console.ReadLine();
+
+        if (double.TryParse(giris, out double note)
+            && note >= 0
+            && note <= 100)
+        {
+            return note;
+        }
+
+        Console.WriteLine("Hatalı giriş! 0 ile 100 arasında bir sayı giriniz.");
+    }
+}
+
+
+
+static double OrtalamaBul2(double x, double y, double z)
+{
+    double ortalama = (x + y + z) / 3;
+    return ortalama;
+}
+
+
+static void DurumYazdir2(double ortalama)
+{
+    if (ortalama >= 50)
+    {
+        Console.WriteLine($"Tebrikler, geçtiniz. Ortalama: {ortalama:F2}");
+    }
+    else
+    {
+        Console.WriteLine($"Maalesef, kaldınız. Ortalama: {ortalama:F2}");
+    }
+}
