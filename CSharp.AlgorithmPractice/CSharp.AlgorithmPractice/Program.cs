@@ -162,3 +162,44 @@ static void DurumYazdir2(double ortalama)
         Console.WriteLine($"Maalesef, kaldınız. Ortalama: {ortalama:F2}");
     }
 }
+
+Console.WriteLine("*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/*/\n\n");
+
+Console.WriteLine("Öğrenci Not Ortalama Sistemi");
+Console.WriteLine("----------------------------");
+
+
+int sinavSayisi;
+Console.Write("Kaç sınav notu gireceksiniz? ");
+sinavSayisi = Convert.ToInt32(Console.ReadLine());
+double[] notlar = new double[sinavSayisi];
+
+for (int i = 0; i < sinavSayisi; i++)
+{
+    Console.Write($"{i + 1}. sınav notunu giriniz: ");
+    notlar[i] = Convert.ToDouble(Console.ReadLine());
+}
+double ortalama3 = OrtalamaBul3(notlar);
+DurumYazdir3(ortalama3);
+
+static double OrtalamaBul3(double[] notlar)
+{
+    double toplam = 0;
+    foreach (double not in notlar)
+    {
+        toplam += not;
+    }
+    return toplam / notlar.Length;
+}
+
+static void DurumYazdir3(double ortalama)
+{
+    if (ortalama >= 50)
+    {
+        Console.WriteLine($"Tebrikler, geçtiniz. Ortalama: {ortalama:F2}");
+    }
+    else
+    {
+        Console.WriteLine($"Maalesef, kaldınız. Ortalama: {ortalama:F2}");
+    }
+}
