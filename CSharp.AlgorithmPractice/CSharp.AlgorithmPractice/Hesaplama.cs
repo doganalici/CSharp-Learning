@@ -31,9 +31,22 @@ namespace CSharp.AlgorithmPractice
        //     }
        // }
 
-        public int Carp(int a,int b)
-        {
-            return a * b;
-        }
+        //public int Carp(int a,int b)
+        //{
+        //    return a * b;
+        //}
+
+        //public int CiftSayiAdedi(int[] sayilar)
+        //{
+        //    int adet = 0;
+        //    foreach (int sayi in sayilar)
+        //    {
+        //        if (sayi % 2 == 0)
+        //        {
+        //            adet++;
+        //        }
+        //    }
+        //    return adet;
+        //}
     }
 }

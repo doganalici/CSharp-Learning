@@ -225,6 +225,45 @@ using CSharp.AlgorithmPractice;
 //Hesaplama.DurumYazdir3(ortalama3);
 
 
-Hesaplama hesaplama = new Hesaplama();
-var sonuc = hesaplama.Carp(3, 5);
-Console.WriteLine($"Sonuç : {sonuc}");
+//Hesaplama hesaplama = new Hesaplama();
+//var sonuc = hesaplama.Carp(3, 5);
+//Console.WriteLine($"Sonuç : {sonuc}");
+
+
+//Hesaplama ciftSayiHesaplama = new Hesaplama();
+//int[] sayilar = { 12, 7, 24, 9, 16, 3, 8 };
+//int ciftSayiAdedi = ciftSayiHesaplama.CiftSayiAdedi(sayilar);
+//Console.WriteLine($"Çift sayı adedi: {ciftSayiAdedi}");
+
+//Kitap kitap = new Kitap
+//{
+//    Id = 1,
+//    KitapAdi = "C# Programlama",
+//    Yazar = "Doğan Alıcı",
+//    SayfaSayisi = 350,
+//    YayinYili = 2023
+//};
+//Console.WriteLine($"Kitap Bilgileri:\nId: {kitap.Id}\nKitap Adı: {kitap.KitapAdi}\nYazar: {kitap.Yazar}\nSayfa Sayısı: {kitap.SayfaSayisi}\nYayın Yılı: {kitap.YayinYili}");
+
+List<Kitap> kitapListesi = new List<Kitap>
+{
+    new Kitap { Id = 1, KitapAdi = "C# Programlama", Yazar = "Doğan Alıcı", SayfaSayisi = 350, YayinYili = 2023 },
+    new Kitap { Id = 2, KitapAdi = "Java Programlama", Yazar = "Ahmet Yılmaz", SayfaSayisi = 400, YayinYili = 2022 },
+    new Kitap { Id = 3, KitapAdi = "Python Programlama", Yazar = "Mehmet Demir", SayfaSayisi = 300, YayinYili = 2021 }
+};
+foreach (var k in kitapListesi)
+{
+    Console.WriteLine($"Id: {k.Id}, Kitap Adı: {k.KitapAdi}, Yazar: {k.Yazar}, Sayfa Sayısı: {k.SayfaSayisi}, Yayın Yılı: {k.YayinYili}");
+}
+
+Console.Write("\nAranacak kitap Id : ");
+int kitapId = Convert.ToInt32(Console.ReadLine());
+Kitap arananKitap = kitapListesi.FirstOrDefault(k => k.Id == kitapId);
+if (arananKitap != null)
+{
+    Console.WriteLine($"Aranan Kitap Bilgileri:\nId: {arananKitap.Id}\nKitap Adı: {arananKitap.KitapAdi}\nYazar: {arananKitap.Yazar}\nSayfa Sayısı: {arananKitap.SayfaSayisi}\nYayın Yılı: {arananKitap.YayinYili}");
+}
+else
+{
+    Console.WriteLine("Aradığınız kitap bulunamadı.");
+}
