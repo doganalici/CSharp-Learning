@@ -245,25 +245,33 @@ using CSharp.AlgorithmPractice;
 //};
 //Console.WriteLine($"Kitap Bilgileri:\nId: {kitap.Id}\nKitap Adı: {kitap.KitapAdi}\nYazar: {kitap.Yazar}\nSayfa Sayısı: {kitap.SayfaSayisi}\nYayın Yılı: {kitap.YayinYili}");
 
-List<Kitap> kitapListesi = new List<Kitap>
-{
-    new Kitap { Id = 1, KitapAdi = "C# Programlama", Yazar = "Doğan Alıcı", SayfaSayisi = 350, YayinYili = 2023 },
-    new Kitap { Id = 2, KitapAdi = "Java Programlama", Yazar = "Ahmet Yılmaz", SayfaSayisi = 400, YayinYili = 2022 },
-    new Kitap { Id = 3, KitapAdi = "Python Programlama", Yazar = "Mehmet Demir", SayfaSayisi = 300, YayinYili = 2021 }
-};
-foreach (var k in kitapListesi)
-{
-    Console.WriteLine($"Id: {k.Id}, Kitap Adı: {k.KitapAdi}, Yazar: {k.Yazar}, Sayfa Sayısı: {k.SayfaSayisi}, Yayın Yılı: {k.YayinYili}");
-}
+//List<Kitap> kitapListesi = new List<Kitap>
+//{
+//    new Kitap { Id = 1, KitapAdi = "C# Programlama", Yazar = "Doğan Alıcı", SayfaSayisi = 350, YayinYili = 2023 },
+//    new Kitap { Id = 2, KitapAdi = "Java Programlama", Yazar = "Ahmet Yılmaz", SayfaSayisi = 400, YayinYili = 2022 },
+//    new Kitap { Id = 3, KitapAdi = "Python Programlama", Yazar = "Mehmet Demir", SayfaSayisi = 300, YayinYili = 2021 }
+//};
+//foreach (var k in kitapListesi)
+//{
+//    Console.WriteLine($"Id: {k.Id}, Kitap Adı: {k.KitapAdi}, Yazar: {k.Yazar}, Sayfa Sayısı: {k.SayfaSayisi}, Yayın Yılı: {k.YayinYili}");
+//}
 
-Console.Write("\nAranacak kitap Id : ");
-int kitapId = Convert.ToInt32(Console.ReadLine());
-Kitap arananKitap = kitapListesi.FirstOrDefault(k => k.Id == kitapId);
-if (arananKitap != null)
-{
-    Console.WriteLine($"Aranan Kitap Bilgileri:\nId: {arananKitap.Id}\nKitap Adı: {arananKitap.KitapAdi}\nYazar: {arananKitap.Yazar}\nSayfa Sayısı: {arananKitap.SayfaSayisi}\nYayın Yılı: {arananKitap.YayinYili}");
-}
-else
-{
-    Console.WriteLine("Aradığınız kitap bulunamadı.");
-}
+//Console.Write("\nAranacak kitap Id : ");
+//int kitapId = Convert.ToInt32(Console.ReadLine());
+//Kitap arananKitap = kitapListesi.FirstOrDefault(k => k.Id == kitapId);
+//if (arananKitap != null)
+//{
+//    Console.WriteLine($"Aranan Kitap Bilgileri:\nId: {arananKitap.Id}\nKitap Adı: {arananKitap.KitapAdi}\nYazar: {arananKitap.Yazar}\nSayfa Sayısı: {arananKitap.SayfaSayisi}\nYayın Yılı: {arananKitap.YayinYili}");
+//}
+//else
+//{
+//    Console.WriteLine("Aradığınız kitap bulunamadı.");
+//}
+
+Kitap kitap1 = new Kitap(1, "C# Programlama", "Doğan Alıcı", 350, 2023);
+Kitap kitap2 = new Kitap(2, "Java Programlama", "Ahmet Yılmaz", 400, 2022);
+Kitap kitap3 = new Kitap(3, "Python Programlama", "Mehmet Demir", 300, 2021);
+kitap1.KitapAdi = "C# Programlama - Güncellenmiş";
+Console.WriteLine($"Kitap 1: {kitap1.KitapAdi} - {kitap1.Yazar}");
+Console.WriteLine($"Kitap 2: {kitap2.KitapAdi} - {kitap2.Yazar}");
+Console.WriteLine($"Kitap 3: {kitap3.KitapAdi} - {kitap3.Yazar}");
