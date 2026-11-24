@@ -268,10 +268,19 @@ using CSharp.AlgorithmPractice;
 //    Console.WriteLine("Aradığınız kitap bulunamadı.");
 //}
 
-Kitap kitap1 = new Kitap(1, "C# Programlama", "Doğan Alıcı", 350, 2023);
-Kitap kitap2 = new Kitap(2, "Java Programlama", "Ahmet Yılmaz", 400, 2022);
-Kitap kitap3 = new Kitap(3, "Python Programlama", "Mehmet Demir", 300, 2021);
-kitap1.KitapAdi = "C# Programlama - Güncellenmiş";
-Console.WriteLine($"Kitap 1: {kitap1.KitapAdi} - {kitap1.Yazar}");
-Console.WriteLine($"Kitap 2: {kitap2.KitapAdi} - {kitap2.Yazar}");
-Console.WriteLine($"Kitap 3: {kitap3.KitapAdi} - {kitap3.Yazar}");
+//Kitap kitap1 = new Kitap(1, "C# Programlama", "Doğan Alıcı", 350, 2023);
+//Kitap kitap2 = new Kitap(2, "Java Programlama", "Ahmet Yılmaz", 400, 2022);
+//Kitap kitap3 = new Kitap(3, "Python Programlama", "Mehmet Demir", 300, 2021);
+//kitap1.KitapAdi = "C# Programlama - Güncellenmiş";
+//Console.WriteLine($"Kitap 1: {kitap1.KitapAdi} - {kitap1.Yazar}");
+//Console.WriteLine($"Kitap 2: {kitap2.KitapAdi} - {kitap2.Yazar}");
+//Console.WriteLine($"Kitap 3: {kitap3.KitapAdi} - {kitap3.Yazar}");
+
+
+BankaHesabi hesap = new BankaHesabi(1, "Doğan Alıcı", 1000);
+hesap.ParaYatir(500);
+hesap.ParaCek(300);
+hesap.ParaCek(2000);
+hesap.ParaYatir(-100);
+var bakiye = hesap.Bakiye;
+Console.WriteLine($"Son bakiye: {bakiye} TL");
