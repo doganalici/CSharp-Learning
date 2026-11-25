@@ -277,10 +277,22 @@ using CSharp.AlgorithmPractice;
 //Console.WriteLine($"Kitap 3: {kitap3.KitapAdi} - {kitap3.Yazar}");
 
 
-BankaHesabi hesap = new BankaHesabi(1, "Doğan Alıcı", 1000);
-hesap.ParaYatir(500);
-hesap.ParaCek(300);
-hesap.ParaCek(2000);
-hesap.ParaYatir(-100);
-var bakiye = hesap.Bakiye;
-Console.WriteLine($"Son bakiye: {bakiye} TL");
+//BankaHesabi hesap = new BankaHesabi(1, "Doğan Alıcı", 1000);
+//hesap.ParaYatir(500);
+//hesap.ParaCek(300);
+//hesap.ParaCek(2000);
+//hesap.ParaYatir(-100);
+//var bakiye = hesap.Bakiye;
+//Console.WriteLine($"Son bakiye: {bakiye} TL");
+
+//BankaHesabi hesap2 = new BankaHesabi(2, "Ahmet Yılmaz", 0);
+//BankaHesabi hesap3 = new BankaHesabi(3, "Mehmet Demir", -500);
+
+Otomobil otomobil = new Otomobil(1, "Toyota", "Corolla", 4);
+Motosiklet motosiklet = new Motosiklet(2, "Honda", "CBR500R", 500);
+
+otomobil.BilgiGoster();
+Console.WriteLine($"Kapı Sayısı: {otomobil.KapiSayisi}\n");
+
+motosiklet.BilgiGoster();
+Console.WriteLine($"Motor Hacmi: {motosiklet.MotorHacmi} cc\n");

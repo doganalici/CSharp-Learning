@@ -14,6 +14,10 @@ namespace CSharp.AlgorithmPractice
 
         public BankaHesabi(int id, string hesapSahibi, decimal bakiye)
         {
+            if (bakiye < 0)
+            {
+                throw new ArgumentException("Bakiye negatif olamaz.");
+            }
             Id = id;
             HesapSahibi = hesapSahibi;
             Bakiye = bakiye;
