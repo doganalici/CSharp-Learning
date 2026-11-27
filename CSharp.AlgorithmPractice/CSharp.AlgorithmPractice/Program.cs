@@ -292,7 +292,11 @@ Otomobil otomobil = new Otomobil(1, "Toyota", "Corolla", 4);
 Motosiklet motosiklet = new Motosiklet(2, "Honda", "CBR500R", 500);
 
 otomobil.BilgiGoster();
-Console.WriteLine($"Kapı Sayısı: {otomobil.KapiSayisi}\n");
-
+Console.WriteLine("-------");
 motosiklet.BilgiGoster();
-Console.WriteLine($"Motor Hacmi: {motosiklet.MotorHacmi} cc\n");
+Console.WriteLine("-------");
+otomobil.KilometreArtir(150);
+otomobil.KilometreArtir(50); 
+otomobil.KilometreArtir(-100); // Hatalı giriş örneği
+
+otomobil.BilgiGoster();

@@ -11,6 +11,7 @@ namespace CSharp.AlgorithmPractice
         public int Id { get; set; }
         public string Marka { get; set; }
         public string Model { get; set; }
+        protected decimal Kilometre { get; set; }
 
         public Arac(int id, string marka, string model)
         {
@@ -18,9 +19,9 @@ namespace CSharp.AlgorithmPractice
             Marka = marka;
             Model = model;
         }
-        public void BilgiGoster()
+        public virtual void BilgiGoster()
         {
-            Console.WriteLine($"Araç Bilgileri: Id: {Id}, Marka: {Marka}, Model: {Model}");
+            Console.WriteLine($"Araç Bilgileri: Id: {Id}, Marka: {Marka}, Model: {Model}, Kilometre: {Kilometre}");
         }
     }
 }

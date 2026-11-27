@@ -13,5 +13,10 @@ namespace CSharp.AlgorithmPractice
         {
             MotorHacmi = motorHacmi;
         }
+        public override void BilgiGoster()
+        {
+            base.BilgiGoster();
+            Console.WriteLine($"Motor Hacmi: {MotorHacmi} cc");
+        }
     }
 }
