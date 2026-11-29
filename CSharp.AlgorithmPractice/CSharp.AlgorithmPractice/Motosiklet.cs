@@ -18,5 +18,9 @@ namespace CSharp.AlgorithmPractice
             base.BilgiGoster();
             Console.WriteLine($"Motor Hacmi: {MotorHacmi} cc");
         }
+        public override void YakitTuruGoster()
+        {
+            Console.WriteLine("Yakıt Türü: Benzin");
+        }
     }
 }

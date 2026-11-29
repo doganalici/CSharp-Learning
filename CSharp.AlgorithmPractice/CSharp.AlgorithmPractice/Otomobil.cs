@@ -14,22 +14,14 @@ namespace CSharp.AlgorithmPractice
         {
             KapiSayisi = kapiSayisi;
         }
-
-        public void KilometreArtir(int mesafe)
-        {
-            if (mesafe > 0)
-            {
-                Kilometre += mesafe;
-            }
-            else
-            {
-                Console.WriteLine("Mesafe pozitif bir değer olmalıdır.");
-            }
-        }
         public override void BilgiGoster()
         {
             base.BilgiGoster();
             Console.WriteLine($"Kapı Sayısı: {KapiSayisi}");
+        }
+        public override void YakitTuruGoster()
+        {
+            Console.WriteLine("Yakıt Türü: Benzin");
         }
     }
 }

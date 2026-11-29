@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace CSharp.AlgorithmPractice
 {
-    public class Arac
+    public abstract class Arac
     {
         public int Id { get; set; }
         public string Marka { get; set; }
@@ -23,5 +23,18 @@ namespace CSharp.AlgorithmPractice
         {
             Console.WriteLine($"Araç Bilgileri: Id: {Id}, Marka: {Marka}, Model: {Model}, Kilometre: {Kilometre}");
         }
+
+        public void KilometreArtir(int mesafe)
+        {
+            if (mesafe > 0)
+            {
+                Kilometre += mesafe;
+            }
+            else
+            {
+                Console.WriteLine("Mesafe pozitif bir değer olmalıdır.");
+            }
+        }
+        public abstract void YakitTuruGoster();
     }
 }

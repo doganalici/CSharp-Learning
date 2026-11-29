@@ -288,15 +288,33 @@ using CSharp.AlgorithmPractice;
 //BankaHesabi hesap2 = new BankaHesabi(2, "Ahmet Yılmaz", 0);
 //BankaHesabi hesap3 = new BankaHesabi(3, "Mehmet Demir", -500);
 
-Otomobil otomobil = new Otomobil(1, "Toyota", "Corolla", 4);
-Motosiklet motosiklet = new Motosiklet(2, "Honda", "CBR500R", 500);
+//Otomobil otomobil = new Otomobil(1, "Toyota", "Corolla", 4);
+//Motosiklet motosiklet = new Motosiklet(2, "Honda", "CBR500R", 500);
 
-otomobil.BilgiGoster();
-Console.WriteLine("-------");
-motosiklet.BilgiGoster();
-Console.WriteLine("-------");
-otomobil.KilometreArtir(150);
-otomobil.KilometreArtir(50); 
-otomobil.KilometreArtir(-100); // Hatalı giriş örneği
+//otomobil.BilgiGoster();
+//Console.WriteLine("-------");
+//motosiklet.BilgiGoster();
+//Console.WriteLine("-------");
+//otomobil.KilometreArtir(150);
+//otomobil.KilometreArtir(50); 
+//otomobil.KilometreArtir(-100); // Hatalı giriş örneği
 
-otomobil.BilgiGoster();
+//otomobil.BilgiGoster();
+
+List<Arac> araclar = new List<Arac>
+{
+    new Otomobil(1, "Toyota", "Corolla", 4),
+    new Motosiklet(2, "Honda", "CBR500R", 500),
+    new Otomobil(3, "Ford", "Focus", 5),
+    new Motosiklet(4, "Yamaha", "MT-07", 700),
+    new Kamyon(5, "Mercedes", "Actros", 18000),
+    new Kamyon(6, "Volvo", "FH16", 20000)
+};
+
+foreach (var arac in araclar)
+{
+    arac.KilometreArtir(100); // Her araca 100 km ekliyoruz
+    arac.BilgiGoster();
+    arac.YakitTuruGoster();
+    Console.WriteLine("-------");
+}
