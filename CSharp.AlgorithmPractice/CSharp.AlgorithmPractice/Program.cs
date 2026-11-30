@@ -316,5 +316,15 @@ foreach (var arac in araclar)
     arac.KilometreArtir(100); // Her araca 100 km ekliyoruz
     arac.BilgiGoster();
     arac.YakitTuruGoster();
-    Console.WriteLine("-------");
+
+
+    if (arac is IBakim bakimYapilabilir)
+    {
+        bakimYapilabilir.BakimYap();
+    }
+    else
+    {
+        Console.WriteLine($"{arac.Marka} - {arac.Model} araç bakım kapsamında değil.");
+    }
+    Console.WriteLine("----------------------------------");
 }

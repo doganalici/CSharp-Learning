@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace CSharp.AlgorithmPractice
 {
-    public class Otomobil:Arac
+    public class Otomobil:Arac, IBakim
     {
         public int KapiSayisi { get; set; }
 
@@ -22,6 +22,11 @@ namespace CSharp.AlgorithmPractice
         public override void YakitTuruGoster()
         {
             Console.WriteLine("Yakıt Türü: Benzin");
+        }
+
+        public void BakimYap()
+        {
+            Console.WriteLine($"{Marka} - {Model} aracının bakımı yapıldı.");
         }
     }
 }
