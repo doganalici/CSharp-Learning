@@ -1,9 +1,11 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-# Visual Studio Version 17
-VisualStudioVersion = 17.14.37906.3 d17.14
+# Visual Studio Version 18
+VisualStudioVersion = 18.12.12412.261 stable
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CSharp.AlgorithmPractice", "CSharp.AlgorithmPractice\CSharp.AlgorithmPractice.csproj", "{B4E86C2E-94F0-464B-AB95-00447A4AF110}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CSharp.OOPPractice", "CSharp.OOPPractice\CSharp.OOPPractice.csproj", "{2CB426AF-38C7-4BBE-B0BC-95A813092B9C}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -15,6 +17,10 @@ Global
 		{B4E86C2E-94F0-464B-AB95-00447A4AF110}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{B4E86C2E-94F0-464B-AB95-00447A4AF110}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{B4E86C2E-94F0-464B-AB95-00447A4AF110}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2CB426AF-38C7-4BBE-B0BC-95A813092B9C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2CB426AF-38C7-4BBE-B0BC-95A813092B9C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2CB426AF-38C7-4BBE-B0BC-95A813092B9C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2CB426AF-38C7-4BBE-B0BC-95A813092B9C}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
