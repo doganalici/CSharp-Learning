@@ -16,6 +16,10 @@ namespace CSharp.OOPPractice
             YayinAyi = yayinAyi;
         }
 
-
+        public override void BilgiGoster()
+        {
+            base.BilgiGoster();
+            Console.WriteLine($"Sayı Numarası: {SayiNumarasi}\nYayın Ayı: {YayinAyi}");
+        }
     }
 }

@@ -16,7 +16,7 @@ namespace CSharp.OOPPractice
         public int SayfaSayisi { get; set; }
         public string Kategori { get; set; }
         public bool OduncAlindiMi { get; set; }
-        
+
 
         public Yayin(int id, string ad, string yayinEvi, int yayinYili, int sayfaSayisi, string kategori)
         {
@@ -54,6 +54,18 @@ namespace CSharp.OOPPractice
             }
         }
 
+        public virtual void BilgiGoster()
+        {
+            Console.WriteLine($"Yayın Bilgileri\nId: {Id}\nAd:{Ad}\nYayın Evi: {YayinEvi}\nYayın Yılı: {YayinYili}\nSayfa Sayısı: {SayfaSayisi}\nKategori: {Kategori}");
+            if (OduncAlindiMi)
+            {
+                Console.WriteLine($"{Ad} ödünç alınmış.");
+            }
+            else
+            {
+                Console.WriteLine($"{Ad} kütüphanede mevcut.");
+            }
+        }
     }
 
 }

@@ -16,5 +16,10 @@ namespace CSharp.OOPPractice
             ISBN = isbn;
         }
 
+        public override void BilgiGoster()
+        {
+            base.BilgiGoster();
+            Console.WriteLine($"Yazar: {Yazar}\nISBN: {ISBN}");
+        }
     }
 }
