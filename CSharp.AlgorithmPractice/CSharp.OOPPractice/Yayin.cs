@@ -34,11 +34,10 @@ namespace CSharp.OOPPractice
             if (!OduncAlindiMi)
             {
                 OduncAlindiMi = true;
-                Console.WriteLine($"{Ad} ödünç alındı.");
             }
             else
             {
-                Console.WriteLine($"{Ad} zaten ödünç alınmış.");
+
             }
         }
         public void IadeEt()
@@ -46,11 +45,10 @@ namespace CSharp.OOPPractice
             if (OduncAlindiMi)
             {
                 OduncAlindiMi = false;
-                Console.WriteLine($"{Ad} iade edildi.");
             }
             else
             {
-                Console.WriteLine($"{Ad} zaten kütüphanede mevcut.");
+
             }
         }
 

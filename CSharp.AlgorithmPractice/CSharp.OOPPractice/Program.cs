@@ -17,8 +17,8 @@ Dergi dergi2 = new Dergi(4, "Science Weekly", "Science Magazines Inc.", 2023, 30
 //Console.WriteLine($"Kitap ödünç durumu : {kitap.OduncAlindiMi}");
 //Console.WriteLine($"Dergi ödünç durumu : {dergi.OduncAlindiMi}");
 
-kitap.OduncAl();
-dergi.OduncAl();
+//kitap.OduncAl();
+//dergi.OduncAl();
 Console.WriteLine("************");
 List<Yayin> yayinlar = new List<Yayin> { kitap, kitap2, dergi, dergi2 };
 foreach (var item in yayinlar)
@@ -26,3 +26,13 @@ foreach (var item in yayinlar)
     item.BilgiGoster();
     Console.WriteLine("------------");
 }
+Uye uye1 = new Uye(1, "Ali", "Veli", "12345678901", "Erkek", new DateTime(1990, 5, 15), "555-1234567");
+Uye uye2 = new Uye(2, "Ayşe", "Yılmaz", "10987654321", "Kadın", new DateTime(1995, 8, 20), "555-9876543");
+
+uye1.OduncAl(kitap);
+uye2.OduncAl(kitap);
+
+uye2.IadeEt(kitap);
+
+uye1.IadeEt(kitap);
+uye2.OduncAl(kitap);
