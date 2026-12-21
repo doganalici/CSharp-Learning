@@ -59,5 +59,21 @@ namespace CSharp.OOPPractice
                 Console.WriteLine($"{yayin.Ad}, {Id} numaralı {Ad} {Soyad} tarafından ödünç alınmamış.");
             }
         }
+
+        public void OduncAlinanYayinlariListele()
+        {
+            if (oduncAlinanYayinlar.Count > 0)
+            {
+                Console.WriteLine($"{Id} numaralı {Ad} {Soyad} tarafından ödünç alınan yayınlar:");
+                foreach (var yayin in oduncAlinanYayinlar)
+                {
+                    Console.WriteLine($"{yayin.Id} - {yayin.Ad}");
+                }
+            }
+            else
+            {
+                Console.WriteLine($"{Id} numaralı {Ad} {Soyad} tarafından ödünç alınan yayın bulunmamaktadır.");
+            }
+        }
     }
 }
