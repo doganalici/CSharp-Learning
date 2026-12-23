@@ -44,6 +44,8 @@ uye1.OduncAlinanYayinlariListele();
 Console.WriteLine("------------");
 uye2.OduncAlinanYayinlariListele();
 Console.WriteLine("------------");
+Console.WriteLine($"Kitabı ödünç alan: {kitap.OduncAlanUye?.Ad}");
 uye1.IadeEt(kitap);
+Console.WriteLine($"İadeden sonra ödünç alan var mı? {kitap.OduncAlanUye != null}");
 Console.WriteLine("------------");
 uye1.OduncAlinanYayinlariListele();

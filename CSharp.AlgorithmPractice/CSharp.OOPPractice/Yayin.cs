@@ -16,6 +16,7 @@ namespace CSharp.OOPPractice
         public int SayfaSayisi { get; set; }
         public string Kategori { get; set; }
         public bool OduncAlindiMi { get; set; }
+        public Uye? OduncAlanUye { get; private set; }
 
 
         public Yayin(int id, string ad, string yayinEvi, int yayinYili, int sayfaSayisi, string kategori)
@@ -29,11 +30,12 @@ namespace CSharp.OOPPractice
             OduncAlindiMi = false;
         }
 
-        public void OduncAl()
+        public void OduncAl(Uye uye)
         {
             if (!OduncAlindiMi)
             {
                 OduncAlindiMi = true;
+                OduncAlanUye = uye;
             }
             else
             {
@@ -45,6 +47,7 @@ namespace CSharp.OOPPractice
             if (OduncAlindiMi)
             {
                 OduncAlindiMi = false;
+                OduncAlanUye = null;
             }
             else
             {
@@ -65,5 +68,4 @@ namespace CSharp.OOPPractice
             }
         }
     }
-
 }

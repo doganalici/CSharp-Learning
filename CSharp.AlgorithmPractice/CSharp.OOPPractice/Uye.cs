@@ -35,7 +35,7 @@ namespace CSharp.OOPPractice
         {
             if (!yayin.OduncAlindiMi)
             {
-                yayin.OduncAl();
+                yayin.OduncAl(this);
                 oduncAlinanYayinlar.Add(yayin);
 
                 Console.WriteLine($"{yayin.Ad}, {Id} numaralı {Ad} {Soyad} tarafından ödünç alındı.");
