@@ -58,9 +58,9 @@ namespace CSharp.OOPPractice
         public virtual void BilgiGoster()
         {
             Console.WriteLine($"Yayın Bilgileri\nId: {Id}\nAd:{Ad}\nYayın Evi: {YayinEvi}\nYayın Yılı: {YayinYili}\nSayfa Sayısı: {SayfaSayisi}\nKategori: {Kategori}");
-            if (OduncAlindiMi)
+            if (OduncAlindiMi && OduncAlanUye != null)
             {
-                Console.WriteLine($"{Ad} ödünç alınmış.");
+                Console.WriteLine($"{Ad}, {OduncAlanUye.Ad} {OduncAlanUye.Soyad} tarafında ödünç alınmış.");
             }
             else
             {
