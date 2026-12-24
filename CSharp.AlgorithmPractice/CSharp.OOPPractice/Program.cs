@@ -36,19 +36,22 @@ Uye uye2 = new Uye(2, "Ayşe", "Yılmaz", "10987654321", "Kadın", new DateTime(
 
 //uye1.IadeEt(kitap);
 //uye2.OduncAl(kitap);
-
+kitap.BilgiGoster();
 uye1.OduncAl(kitap);
 uye1.OduncAl(dergi);
+Console.WriteLine("------------");
+dergi.BilgiGoster();
 Console.WriteLine("------------");
 uye1.OduncAlinanYayinlariListele();
 Console.WriteLine("------------");
 uye2.OduncAlinanYayinlariListele();
 Console.WriteLine("------------");
 //Console.WriteLine($"Kitabı ödünç alan: {kitap.OduncAlanUye?.Ad}");
-Console.WriteLine("------------");
+//Console.WriteLine("------------");
 kitap.BilgiGoster();
 Console.WriteLine("------------");
 uye1.IadeEt(kitap);
+kitap.BilgiGoster();
 Console.WriteLine($"İadeden sonra ödünç alan var mı? {kitap.OduncAlanUye != null}");
 Console.WriteLine("------------");
 uye1.OduncAlinanYayinlariListele();
