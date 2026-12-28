@@ -54,11 +54,20 @@ uye1.OduncAl(kitap);
 uye2.OduncAl(kitap2);
 uye1.OduncAl(dergi);
 Console.WriteLine();
-List<Yayin> yayinlar = new List<Yayin> { kitap, kitap2, dergi, dergi2 };
-foreach (var item in yayinlar)
+//List<Yayin> yayinlar = new List<Yayin> { kitap, kitap2, dergi, dergi2 };
+
+Kutuphane kutuphane = new Kutuphane();
+kutuphane.YayinEkle(kitap);
+kutuphane.YayinEkle(kitap2);
+kutuphane.YayinEkle(dergi);
+kutuphane.YayinEkle(dergi2);
+foreach (var item in kutuphane.YayinlariListele())
 {
     item.BilgiGoster();
     Console.WriteLine("------------");
 }
+
+kutuphane.OdunctekiYayinlariListele();
+Console.WriteLine();
 uye1.IadeEt(kitap);
 kitap.BilgiGoster();
