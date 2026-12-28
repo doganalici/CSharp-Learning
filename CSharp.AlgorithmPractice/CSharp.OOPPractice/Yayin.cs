@@ -18,6 +18,7 @@ namespace CSharp.OOPPractice
         public bool OduncAlindiMi { get; private set; }
         public Uye? OduncAlanUye { get; private set; }
         public DateTime? OduncAlinmaTarihi { get; private set; }
+        public DateTime? IadeSonTarihi { get; private set; }
 
 
         public Yayin(int id, string ad, string yayinEvi, int yayinYili, int sayfaSayisi, string kategori)
@@ -38,6 +39,7 @@ namespace CSharp.OOPPractice
                 OduncAlindiMi = true;
                 OduncAlanUye = uye;
                 OduncAlinmaTarihi = DateTime.Now;
+                IadeSonTarihi = OduncAlinmaTarihi?.AddDays(14);
             }
             else
             {
@@ -51,6 +53,7 @@ namespace CSharp.OOPPractice
                 OduncAlindiMi = false;
                 OduncAlanUye = null;
                 OduncAlinmaTarihi = null;
+                IadeSonTarihi = null;
             }
             else
             {
@@ -65,6 +68,7 @@ namespace CSharp.OOPPractice
             {
                 Console.WriteLine($"{Ad}, {OduncAlanUye.Ad} {OduncAlanUye.Soyad} tarafında ödünç alınmış.");
                 Console.WriteLine($"Ödünç alınma tarihi: {OduncAlinmaTarihi?.ToString("dd.MM.yyyy")}");
+                Console.WriteLine($"İade son tarihi: {IadeSonTarihi?.ToString("dd.MM.yyyy")}");
             }
             else
             {

@@ -20,12 +20,6 @@ Dergi dergi2 = new Dergi(4, "Science Weekly", "Science Magazines Inc.", 2023, 30
 //kitap.OduncAl();
 //dergi.OduncAl();
 //Console.WriteLine("************");
-//List<Yayin> yayinlar = new List<Yayin> { kitap, kitap2, dergi, dergi2 };
-//foreach (var item in yayinlar)
-//{
-//    item.BilgiGoster();
-//    Console.WriteLine("------------");
-//}
 Uye uye1 = new Uye(1, "Ali", "Veli", "12345678901", "Erkek", new DateTime(1990, 5, 15), "555-1234567");
 Uye uye2 = new Uye(2, "Ayşe", "Yılmaz", "10987654321", "Kadın", new DateTime(1995, 8, 20), "555-9876543");
 
@@ -36,22 +30,35 @@ Uye uye2 = new Uye(2, "Ayşe", "Yılmaz", "10987654321", "Kadın", new DateTime(
 
 //uye1.IadeEt(kitap);
 //uye2.OduncAl(kitap);
-kitap.BilgiGoster();
-uye1.OduncAl(kitap);
-uye1.OduncAl(dergi);
-Console.WriteLine("------------");
-dergi.BilgiGoster();
-Console.WriteLine("------------");
-uye1.OduncAlinanYayinlariListele();
-Console.WriteLine("------------");
-uye2.OduncAlinanYayinlariListele();
-Console.WriteLine("------------");
-//Console.WriteLine($"Kitabı ödünç alan: {kitap.OduncAlanUye?.Ad}");
+//kitap.BilgiGoster();
+//uye1.OduncAl(kitap);
+//uye1.OduncAl(dergi);
 //Console.WriteLine("------------");
-kitap.BilgiGoster();
-Console.WriteLine("------------");
+//dergi.BilgiGoster();
+//Console.WriteLine("------------");
+//uye1.OduncAlinanYayinlariListele();
+//Console.WriteLine("------------");
+//uye2.OduncAlinanYayinlariListele();
+//Console.WriteLine("------------");
+////Console.WriteLine($"Kitabı ödünç alan: {kitap.OduncAlanUye?.Ad}");
+////Console.WriteLine("------------");
+//kitap.BilgiGoster();
+//Console.WriteLine("------------");
+//uye1.IadeEt(kitap);
+//kitap.BilgiGoster();
+//Console.WriteLine($"İadeden sonra ödünç alan var mı? {kitap.OduncAlanUye != null}");
+//Console.WriteLine("------------");
+//uye1.OduncAlinanYayinlariListele();
+
+uye1.OduncAl(kitap);
+uye2.OduncAl(kitap2);
+uye1.OduncAl(dergi);
+Console.WriteLine();
+List<Yayin> yayinlar = new List<Yayin> { kitap, kitap2, dergi, dergi2 };
+foreach (var item in yayinlar)
+{
+    item.BilgiGoster();
+    Console.WriteLine("------------");
+}
 uye1.IadeEt(kitap);
 kitap.BilgiGoster();
-Console.WriteLine($"İadeden sonra ödünç alan var mı? {kitap.OduncAlanUye != null}");
-Console.WriteLine("------------");
-uye1.OduncAlinanYayinlariListele();
