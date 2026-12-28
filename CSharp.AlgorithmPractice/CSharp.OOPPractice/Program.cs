@@ -61,13 +61,16 @@ kutuphane.YayinEkle(kitap);
 kutuphane.YayinEkle(kitap2);
 kutuphane.YayinEkle(dergi);
 kutuphane.YayinEkle(dergi2);
+
+
+kutuphane.OdunctekiYayinlariListele();
+Console.WriteLine();
+kutuphane.YayinSil(kitap);
+kutuphane.YayinSil(dergi2);
+kutuphane.YayinSil(dergi2);
+uye1.IadeEt(kitap);
 foreach (var item in kutuphane.YayinlariListele())
 {
     item.BilgiGoster();
     Console.WriteLine("------------");
 }
-
-kutuphane.OdunctekiYayinlariListele();
-Console.WriteLine();
-uye1.IadeEt(kitap);
-kitap.BilgiGoster();

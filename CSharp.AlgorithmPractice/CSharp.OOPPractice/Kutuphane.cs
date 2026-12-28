@@ -17,7 +17,19 @@ namespace CSharp.OOPPractice
 
         public void YayinSil(Yayin yayin)
         {
-            yayinlar.Remove(yayin);
+            if (yayin.OduncAlindiMi)
+            {
+                Console.WriteLine($"{yayin.Ad} ödünçte olduğu için silinemez.");
+                return;
+            }
+            if (yayinlar.Remove(yayin))
+            {
+                Console.WriteLine($"{yayin.Ad} yayını silindi.");
+            }
+            else
+            {
+                Console.WriteLine($"{yayin.Ad} yayını listede bulunamadı.");
+            }
         }
 
         public IEnumerable<Yayin> YayinlariListele()
