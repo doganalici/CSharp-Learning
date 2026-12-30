@@ -46,5 +46,14 @@ namespace CSharp.OOPPractice
                 Console.WriteLine("------------");
             }
         }
+        public Yayin? YayinBul(int id)
+        {
+            return yayinlar.FirstOrDefault(y => y.Id == id);
+        }
+
+        public IEnumerable<Yayin> YayinAra(string arama)
+        {
+            return yayinlar.Where(y => y.Ad.Contains(arama,StringComparison.OrdinalIgnoreCase));
+        }
     }
 }

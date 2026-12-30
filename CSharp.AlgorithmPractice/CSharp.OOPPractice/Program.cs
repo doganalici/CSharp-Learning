@@ -74,3 +74,44 @@ foreach (var item in kutuphane.YayinlariListele())
     item.BilgiGoster();
     Console.WriteLine("------------");
 }
+
+Console.WriteLine("YAYIN BULMA");
+Console.WriteLine("------------");
+Yayin? yayinBulunan = kutuphane.YayinBul(3);
+if (yayinBulunan != null)
+{
+    yayinBulunan.BilgiGoster();
+}
+else
+{
+    Console.WriteLine("3 numaralı yayın bulunamadı.");
+}
+Console.WriteLine();
+Yayin? yayinBulunan2 = kutuphane.YayinBul(999);
+if (yayinBulunan2 == null)
+{
+    Console.WriteLine("999 numaralı yayın bulunamadı.");
+}
+Console.WriteLine();
+Console.WriteLine("YAYIN ARAMA");
+Console.WriteLine("------------");
+var bulunanYayinlar = kutuphane.YayinAra("C#");
+foreach (var yayin in bulunanYayinlar)
+{
+    yayin.BilgiGoster();
+    Console.WriteLine("------------");
+}
+
+var bulunanYayinlar2 = kutuphane.YayinAra("Java");
+if (!bulunanYayinlar2.Any())
+{
+    Console.WriteLine("Java ile ilgili yayın bulunamadı.");
+}
+else
+{
+    foreach (var yayin in bulunanYayinlar2)
+    {
+        yayin.BilgiGoster();
+        Console.WriteLine("------------");
+    }
+}
