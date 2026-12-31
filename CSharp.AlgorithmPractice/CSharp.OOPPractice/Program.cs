@@ -59,6 +59,7 @@ Console.WriteLine();
 Kutuphane kutuphane = new Kutuphane();
 kutuphane.YayinEkle(kitap);
 kutuphane.YayinEkle(kitap2);
+kutuphane.YayinEkle(kitap2);
 kutuphane.YayinEkle(dergi);
 kutuphane.YayinEkle(dergi2);
 
@@ -115,3 +116,5 @@ else
         Console.WriteLine("------------");
     }
 }
+Console.WriteLine("------------");
+kutuphane.DurumOzetiGoster();

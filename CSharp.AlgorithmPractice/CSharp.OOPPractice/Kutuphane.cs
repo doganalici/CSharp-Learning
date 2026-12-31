@@ -10,9 +10,19 @@ namespace CSharp.OOPPractice
     {
         private readonly List<Yayin> yayinlar = new List<Yayin>();
 
-        public void YayinEkle(Yayin yayin)
+        public Yayin? YayinEkle(Yayin yayin)
         {
-            yayinlar.Add(yayin);
+            if (yayinlar.Any(y => y.Id == yayin.Id))
+            {
+                Console.WriteLine($"{yayin.Ad} yayını zaten mevcut.");
+                return null;
+            }
+            else
+            {
+                yayinlar.Add(yayin);
+                Console.WriteLine($"{yayin.Ad} yayını eklendi.");
+                return yayin;
+            }
         }
 
         public void YayinSil(Yayin yayin)
@@ -54,6 +64,14 @@ namespace CSharp.OOPPractice
         public IEnumerable<Yayin> YayinAra(string arama)
         {
             return yayinlar.Where(y => y.Ad.Contains(arama,StringComparison.OrdinalIgnoreCase));
+        }
+
+        public void DurumOzetiGoster()
+        {
+            Console.WriteLine("Kütüphane Durum Özeti:");
+            Console.WriteLine($"Toplam Yayın Sayısı: {yayinlar.Count}");
+            Console.WriteLine($"Ödünçteki Yayın Sayısı: {yayinlar.Count(y => y.OduncAlindiMi)}");
+            Console.WriteLine($"Kütüphanedeki Mevcut Yayın Sayısı: {yayinlar.Count(y => !y.OduncAlindiMi)}");
         }
     }
 }
